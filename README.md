@@ -4,7 +4,10 @@
 
 Steam版『Braveland』の非公式日本語化パッチです。
 
-
+<img width="900" alt="20261229235901_1" src="https://github.com/user-attachments/assets/ad014191-2863-4d1c-9b41-7c99b87bed5f" />
+<img width="900"  alt="20261230001448_1" src="https://github.com/user-attachments/assets/6d9b0bb7-611a-4ff9-8593-b6884c33cfed" />
+<img width="900"  alt="20261230000207_1" src="https://github.com/user-attachments/assets/0457f78e-ef81-43a9-bee5-0c500cc30c9d" />
+<img width="900"  alt="20261229235943_1" src="https://github.com/user-attachments/assets/4768c49e-fde7-4a47-a988-bf891ae9f7ad" />
 
 ## ダウンロード
 
